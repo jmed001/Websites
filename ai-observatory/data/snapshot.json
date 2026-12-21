@@ -6,573 +6,573 @@
   "eci": {
     "source": "Epoch AI",
     "url": "https://epoch.ai/eci",
-    "last_source_date": "2026-12-20",
+    "last_source_date": "2026-12-21",
     "method_update": "2026-11-04",
     "method_note": "Epoch ECI changed to a Bayesian fit on 2026-11-04, so older methodology estimates should not be stitched into a growth trend without adjusting for revisions.",
     "models": [
       {
+        "model": "GPT-Ada",
+        "lab": "OpenAI",
+        "score": 177.39,
+        "low": 172.72,
+        "high": 182.81
+      },
+      {
         "model": "GPT-6.3 Astra",
         "lab": "OpenAI",
-        "score": 174.7,
-        "low": 171.04,
-        "high": 178.85
+        "score": 174.75,
+        "low": 170.83,
+        "high": 179.36
       },
       {
         "model": "Claude Fable 5.2",
         "lab": "Anthropic",
-        "score": 172.51,
-        "low": 169.33,
-        "high": 176.05
+        "score": 172.11,
+        "low": 168.85,
+        "high": 175.93
       },
       {
         "model": "GPT-6.2 Astra",
         "lab": "OpenAI",
-        "score": 170.9,
-        "low": 167.9,
-        "high": 174.29
+        "score": 171.07,
+        "low": 167.85,
+        "high": 174.76
       },
       {
         "model": "Gemini 4 Neon",
         "lab": "Google DeepMind",
-        "score": 170.46,
-        "low": 167.55,
-        "high": 173.8
-      },
-      {
-        "model": "GPT-6 Astra",
-        "lab": "OpenAI",
-        "score": 169.14,
-        "low": 166.38,
-        "high": 172.22
+        "score": 170.9,
+        "low": 167.74,
+        "high": 174.39
       },
       {
         "model": "Gemini 4 Carbon",
         "lab": "Google DeepMind",
-        "score": 169.05,
-        "low": 166.2,
-        "high": 172.18
+        "score": 169.62,
+        "low": 166.61,
+        "high": 172.99
+      },
+      {
+        "model": "GPT-6 Astra",
+        "lab": "OpenAI",
+        "score": 169.43,
+        "low": 166.54,
+        "high": 172.73
       },
       {
         "model": "GPT-6.2 Sol",
         "lab": "OpenAI",
-        "score": 168.53,
-        "low": 165.66,
-        "high": 171.72
-      },
-      {
-        "model": "GPT-6.1 Sol",
-        "lab": "OpenAI",
-        "score": 168.29,
-        "low": 165.57,
-        "high": 171.34
+        "score": 169.37,
+        "low": 166.35,
+        "high": 172.78
       },
       {
         "model": "Claude Opus 5.5",
         "lab": "Anthropic",
-        "score": 168.18,
-        "low": 165.52,
-        "high": 171.17
+        "score": 168.29,
+        "low": 165.48,
+        "high": 171.56
+      },
+      {
+        "model": "GPT-6.1 Sol",
+        "lab": "OpenAI",
+        "score": 168.02,
+        "low": 165.2,
+        "high": 171.22
       },
       {
         "model": "GPT-6.1 Terra",
         "lab": "OpenAI",
-        "score": 167.06,
-        "low": 164.38,
-        "high": 170.05
+        "score": 167.51,
+        "low": 164.66,
+        "high": 170.75
       },
       {
         "model": "Gemini 4 Argon",
         "lab": "Google DeepMind",
-        "score": 166.47,
-        "low": 163.94,
-        "high": 169.34
+        "score": 166.49,
+        "low": 163.85,
+        "high": 169.39
       },
       {
         "model": "Claude Fable 5.1",
         "lab": "Anthropic",
-        "score": 166.36,
-        "low": 163.81,
-        "high": 169.15
+        "score": 166.24,
+        "low": 163.63,
+        "high": 169.19
       },
       {
         "model": "Claude Sonnet 5.5",
         "lab": "Anthropic",
-        "score": 166.01,
-        "low": 163.55,
-        "high": 168.85
+        "score": 165.92,
+        "low": 163.32,
+        "high": 168.8
       },
       {
         "model": "Gemini 4 Hydrogen",
         "lab": "Google DeepMind",
-        "score": 165.85,
-        "low": 163.38,
-        "high": 168.66
+        "score": 165.64,
+        "low": 163.1,
+        "high": 168.57
       },
       {
         "model": "Claude Opus 5",
         "lab": "Anthropic",
-        "score": 164.4,
-        "low": 162.04,
-        "high": 167.08
-      },
-      {
-        "model": "Claude Fable 5",
-        "lab": "Anthropic",
-        "score": 164.02,
-        "low": 161.74,
-        "high": 166.6
+        "score": 164.25,
+        "low": 161.77,
+        "high": 166.97
       },
       {
         "model": "GPT-6 Sol",
         "lab": "OpenAI",
-        "score": 163.55,
-        "low": 161.26,
-        "high": 166.15
+        "score": 163.79,
+        "low": 161.42,
+        "high": 166.43
       },
       {
-        "model": "GPT-5.6 Sol",
-        "lab": "OpenAI",
-        "score": 163.03,
-        "low": 160.8,
-        "high": 165.58
+        "model": "Claude Fable 5",
+        "lab": "Anthropic",
+        "score": 163.64,
+        "low": 161.35,
+        "high": 166.24
       },
       {
         "model": "GPT-5.5 Pro",
         "lab": "OpenAI",
-        "score": 162.83,
-        "low": 160.3,
-        "high": 165.78
+        "score": 162.96,
+        "low": 160.2,
+        "high": 166.06
+      },
+      {
+        "model": "GPT-5.6 Sol",
+        "lab": "OpenAI",
+        "score": 162.89,
+        "low": 160.66,
+        "high": 165.4
       },
       {
         "model": "Muse Wonder",
         "lab": "Meta AI",
-        "score": 161.45,
-        "low": 159.32,
-        "high": 163.87
+        "score": 161.67,
+        "low": 159.47,
+        "high": 164.09
       },
       {
         "model": "Kimi K3.1 Pro",
         "lab": "Moonshot",
-        "score": 161.1,
-        "low": 158.98,
+        "score": 161.07,
+        "low": 158.94,
         "high": 163.5
       },
       {
         "model": "GPT-5.6 Terra",
         "lab": "OpenAI",
-        "score": 160.8,
-        "low": 158.74,
-        "high": 163.21
+        "score": 160.52,
+        "low": 158.37,
+        "high": 162.84
       },
       {
         "model": "Tencent Hy4",
         "lab": "Tencent",
-        "score": 160.77,
-        "low": 158.46,
-        "high": 163.27
-      },
-      {
-        "model": "Muse Ember 1.1",
-        "lab": "Meta AI",
-        "score": 160.55,
-        "low": 158.14,
-        "high": 163.21
-      },
-      {
-        "model": "Mistral 5 Flash Preview",
-        "lab": "Mistral AI,Nvidia",
-        "score": 160.37,
-        "low": 157.92,
-        "high": 163.08
+        "score": 160.31,
+        "low": 158.05,
+        "high": 162.79
       },
       {
         "model": "GPT-5.4 Pro",
         "lab": "OpenAI",
-        "score": 160.32,
-        "low": 158.03,
-        "high": 162.96
+        "score": 160.25,
+        "low": 157.81,
+        "high": 162.97
       },
       {
-        "model": "Claude Haiku 5.5",
-        "lab": "Anthropic",
-        "score": 160.25,
-        "low": 158.23,
-        "high": 162.55
+        "model": "Muse Ember 1.1",
+        "lab": "Meta AI",
+        "score": 160.23,
+        "low": 157.82,
+        "high": 162.92
+      },
+      {
+        "model": "Mistral 5 Flash Preview",
+        "lab": "Mistral AI,Nvidia",
+        "score": 160.2,
+        "low": 157.77,
+        "high": 162.98
       },
       {
         "model": "GPT-5.5",
         "lab": "OpenAI",
-        "score": 160.13,
-        "low": 158.14,
-        "high": 162.32
+        "score": 160.15,
+        "low": 158.16,
+        "high": 162.34
       },
       {
-        "model": "Qwen4-Max",
-        "lab": "Alibaba",
-        "score": 159.89,
-        "low": 157.77,
-        "high": 162.26
+        "model": "Claude Haiku 5.5",
+        "lab": "Anthropic",
+        "score": 160.05,
+        "low": 157.97,
+        "high": 162.32
       },
       {
         "model": "Claude Opus 4.8",
         "lab": "Anthropic",
-        "score": 159.81,
-        "low": 157.8,
-        "high": 162.06
+        "score": 159.58,
+        "low": 157.57,
+        "high": 161.83
+      },
+      {
+        "model": "Qwen4-Max",
+        "lab": "Alibaba",
+        "score": 159.55,
+        "low": 157.41,
+        "high": 161.95
       },
       {
         "model": "DeepSeek V4.1 Flash 1017",
         "lab": "DeepSeek",
-        "score": 159.03,
-        "low": 157.01,
-        "high": 161.38
+        "score": 158.75,
+        "low": 156.7,
+        "high": 161.02
       },
       {
         "model": "Inkling 2 Small",
         "lab": "Thinking Machines",
-        "score": 159.02,
-        "low": 156.68,
-        "high": 161.57
-      },
-      {
-        "model": "Gemini 3.8 Flash",
-        "lab": "Google DeepMind",
-        "score": 158.95,
-        "low": 157.08,
-        "high": 161.17
+        "score": 158.45,
+        "low": 155.93,
+        "high": 161.21
       },
       {
         "model": "Kimi K3",
         "lab": "Moonshot",
-        "score": 158.48,
-        "low": 156.62,
-        "high": 160.51
-      },
-      {
-        "model": "Muse Spark 1.3",
-        "lab": "Meta AI",
-        "score": 158.33,
-        "low": 156.38,
-        "high": 160.55
-      },
-      {
-        "model": "Muse Ember",
-        "lab": "Meta AI",
-        "score": 158.31,
-        "low": 156.18,
-        "high": 160.58
+        "score": 158.37,
+        "low": 156.53,
+        "high": 160.5
       },
       {
         "model": "Gemini 3.7 Flash",
         "lab": "Google DeepMind",
-        "score": 158.27,
-        "low": 156.34,
-        "high": 160.43
+        "score": 158.36,
+        "low": 156.41,
+        "high": 160.55
+      },
+      {
+        "model": "Gemini 3.8 Flash",
+        "lab": "Google DeepMind",
+        "score": 158.2,
+        "low": 156.35,
+        "high": 160.32
+      },
+      {
+        "model": "Muse Spark 1.3",
+        "lab": "Meta AI",
+        "score": 158.15,
+        "low": 156.22,
+        "high": 160.27
+      },
+      {
+        "model": "Muse Ember",
+        "lab": "Meta AI",
+        "score": 158.07,
+        "low": 155.95,
+        "high": 160.39
       },
       {
         "model": "GPT-5.4",
         "lab": "OpenAI",
-        "score": 157.82,
-        "low": 155.99,
-        "high": 159.8
+        "score": 157.68,
+        "low": 155.89,
+        "high": 159.63
       },
       {
         "model": "Grok 4.6",
         "lab": "xAI",
-        "score": 157.81,
-        "low": 156.0,
-        "high": 159.85
-      },
-      {
-        "model": "Qwen 3.8 Max",
-        "lab": "Alibaba",
-        "score": 157.56,
-        "low": 155.51,
-        "high": 159.82
-      },
-      {
-        "model": "Claude Opus 4.7",
-        "lab": "Anthropic",
-        "score": 157.37,
-        "low": 155.57,
-        "high": 159.37
-      },
-      {
-        "model": "GPT-5.2 Pro",
-        "lab": "OpenAI",
-        "score": 157.36,
-        "low": 155.17,
-        "high": 159.72
-      },
-      {
-        "model": "Amazon Ergo",
-        "lab": "Amazon",
-        "score": 157.17,
-        "low": 155.09,
-        "high": 159.4
+        "score": 157.62,
+        "low": 155.72,
+        "high": 159.73
       },
       {
         "model": "GLM-5.4",
         "lab": "Z.ai (Zhipu AI)",
-        "score": 157.17,
-        "low": 155.07,
-        "high": 159.43
+        "score": 157.54,
+        "low": 155.42,
+        "high": 159.88
+      },
+      {
+        "model": "Qwen 3.8 Max",
+        "lab": "Alibaba",
+        "score": 157.39,
+        "low": 155.42,
+        "high": 159.5
+      },
+      {
+        "model": "Amazon Ergo",
+        "lab": "Amazon",
+        "score": 157.21,
+        "low": 155.14,
+        "high": 159.35
+      },
+      {
+        "model": "Mistral 5 Nano Preview",
+        "lab": "Mistral AI,Nvidia",
+        "score": 157.19,
+        "low": 154.69,
+        "high": 159.89
+      },
+      {
+        "model": "GPT-5.2 Pro",
+        "lab": "OpenAI",
+        "score": 157.15,
+        "low": 154.98,
+        "high": 159.53
+      },
+      {
+        "model": "Claude Opus 4.7",
+        "lab": "Anthropic",
+        "score": 156.92,
+        "low": 155.2,
+        "high": 158.92
       },
       {
         "model": "GLM-5.3",
         "lab": "Z.ai (Zhipu AI)",
-        "score": 157.06,
-        "low": 155.14,
-        "high": 159.18
-      },
-      {
-        "model": "DeepSeek V4.1 Flash",
-        "lab": "DeepSeek",
-        "score": 156.9,
-        "low": 155.09,
-        "high": 158.94
-      },
-      {
-        "model": "GPT-5.6 Luna",
-        "lab": "OpenAI",
-        "score": 156.85,
-        "low": 155.07,
-        "high": 158.84
-      },
-      {
-        "model": "Claude Sonnet 5",
-        "lab": "Anthropic",
         "score": 156.82,
         "low": 154.91,
-        "high": 158.91
+        "high": 158.95
       },
       {
         "model": "GPT-6 Luna",
         "lab": "OpenAI",
-        "score": 156.74,
-        "low": 154.92,
+        "score": 156.81,
+        "low": 155.05,
         "high": 158.75
+      },
+      {
+        "model": "Claude Sonnet 5",
+        "lab": "Anthropic",
+        "score": 156.73,
+        "low": 154.88,
+        "high": 158.76
+      },
+      {
+        "model": "DeepSeek V4.1 Flash",
+        "lab": "DeepSeek",
+        "score": 156.68,
+        "low": 154.87,
+        "high": 158.7
+      },
+      {
+        "model": "GPT-5.6 Luna",
+        "lab": "OpenAI",
+        "score": 156.63,
+        "low": 154.88,
+        "high": 158.57
+      },
+      {
+        "model": "Muse Glimmer 1.5",
+        "lab": "Meta AI",
+        "score": 156.34,
+        "low": 154.1,
+        "high": 158.74
       },
       {
         "model": "Grok 4.7",
         "lab": "xAI",
-        "score": 156.57,
-        "low": 154.76,
-        "high": 158.54
-      },
-      {
-        "model": "Gemini 3.1 Pro",
-        "lab": "Google DeepMind",
-        "score": 156.25,
-        "low": 154.61,
-        "high": 158.06
+        "score": 156.23,
+        "low": 154.37,
+        "high": 158.26
       },
       {
         "model": "Claude Opus 4.6",
         "lab": "Anthropic",
-        "score": 156.21,
-        "low": 154.55,
-        "high": 158.06
+        "score": 155.99,
+        "low": 154.31,
+        "high": 157.84
       },
       {
-        "model": "Qwen3.8 Max (0902)",
-        "lab": "Alibaba",
-        "score": 156.04,
-        "low": 154.06,
-        "high": 158.08
+        "model": "Gemini 3.1 Pro",
+        "lab": "Google DeepMind",
+        "score": 155.75,
+        "low": 154.09,
+        "high": 157.56
       },
       {
         "model": "DeepSeek V4 Pro 0813",
         "lab": "DeepSeek",
-        "score": 155.89,
-        "low": 154.14,
-        "high": 157.86
+        "score": 155.68,
+        "low": 153.88,
+        "high": 157.6
+      },
+      {
+        "model": "Qwen3.8 Max (0902)",
+        "lab": "Alibaba",
+        "score": 155.65,
+        "low": 153.6,
+        "high": 157.78
       },
       {
         "model": "Muse Spark Open",
         "lab": "Meta AI",
-        "score": 155.57,
-        "low": 153.59,
-        "high": 157.67
+        "score": 155.22,
+        "low": 153.17,
+        "high": 157.48
       },
       {
         "model": "Gemini 3.5 Flash",
         "lab": "Google DeepMind",
-        "score": 155.38,
-        "low": 153.57,
-        "high": 157.33
+        "score": 154.98,
+        "low": 153.19,
+        "high": 156.97
       },
       {
         "model": "Gemini 3.6 Flash",
         "lab": "Google DeepMind",
-        "score": 155.12,
-        "low": 153.38,
-        "high": 157.05
-      },
-      {
-        "model": "Muse Spark 1.2",
-        "lab": "Meta AI",
-        "score": 155.05,
-        "low": 152.76,
-        "high": 157.53
-      },
-      {
-        "model": "Mistral Large 4",
-        "lab": "Mistral AI",
-        "score": 154.98,
-        "low": 152.5,
-        "high": 157.5
+        "score": 154.85,
+        "low": 153.11,
+        "high": 156.79
       },
       {
         "model": "Grok 4.5",
         "lab": "xAI",
-        "score": 154.89,
-        "low": 153.17,
-        "high": 156.74
+        "score": 154.73,
+        "low": 152.98,
+        "high": 156.69
+      },
+      {
+        "model": "Muse Glimmer 1.5 INT4",
+        "lab": "Meta AI",
+        "score": 154.73,
+        "low": 152.55,
+        "high": 157.04
+      },
+      {
+        "model": "Muse Spark 1.2",
+        "lab": "Meta AI",
+        "score": 154.68,
+        "low": 152.45,
+        "high": 157.04
       },
       {
         "model": "Muse Spark 1.1",
         "lab": "Meta AI",
-        "score": 154.84,
-        "low": 152.29,
-        "high": 157.53
-      },
-      {
-        "model": "GPT-5.2",
-        "lab": "OpenAI",
-        "score": 154.52,
-        "low": 152.97,
-        "high": 156.16
+        "score": 154.59,
+        "low": 152.09,
+        "high": 157.26
       },
       {
         "model": "Qwen3.7-Max",
         "lab": "Alibaba",
-        "score": 154.47,
-        "low": 152.63,
-        "high": 156.54
+        "score": 154.37,
+        "low": 152.49,
+        "high": 156.39
+      },
+      {
+        "model": "GPT-5.2",
+        "lab": "OpenAI",
+        "score": 154.36,
+        "low": 152.76,
+        "high": 156.09
       },
       {
         "model": "DeepSeek V4 Flash 0731",
         "lab": "DeepSeek",
-        "score": 154.34,
-        "low": 152.54,
-        "high": 156.26
+        "score": 154.09,
+        "low": 152.26,
+        "high": 156.03
+      },
+      {
+        "model": "Mistral Large 4",
+        "lab": "Mistral AI",
+        "score": 153.9,
+        "low": 151.3,
+        "high": 156.53
       },
       {
         "model": "GLM-5.3-Flash",
         "lab": "Z.ai (Zhipu AI)",
-        "score": 153.66,
-        "low": 152.0,
-        "high": 155.45
+        "score": 153.45,
+        "low": 151.72,
+        "high": 155.28
       },
       {
         "model": "GLM-5.2",
         "lab": "Z.ai (Zhipu AI)",
-        "score": 153.1,
-        "low": 151.49,
-        "high": 154.82
-      },
-      {
-        "model": "Muse Spark",
-        "lab": "Meta AI",
-        "score": 153.06,
-        "low": 150.94,
-        "high": 155.33
-      },
-      {
-        "model": "Mistral Large 4 Preview",
-        "lab": "Mistral AI",
-        "score": 153.01,
-        "low": 151.28,
-        "high": 154.81
+        "score": 152.97,
+        "low": 151.39,
+        "high": 154.68
       },
       {
         "model": "Gemini 3 Pro",
         "lab": "Google DeepMind",
-        "score": 152.98,
-        "low": 151.38,
-        "high": 154.62
+        "score": 152.67,
+        "low": 151.07,
+        "high": 154.37
       },
       {
-        "model": "Claude Sonnet 4.6",
-        "lab": "Anthropic",
-        "score": 152.72,
-        "low": 151.13,
-        "high": 154.38
+        "model": "Mistral Large 4 Preview",
+        "lab": "Mistral AI",
+        "score": 152.47,
+        "low": 150.74,
+        "high": 154.29
       },
       {
         "model": "Gemini 3 Flash",
         "lab": "Google DeepMind",
-        "score": 152.29,
-        "low": 150.82,
-        "high": 153.88
+        "score": 152.17,
+        "low": 150.66,
+        "high": 153.81
+      },
+      {
+        "model": "Claude Sonnet 4.6",
+        "lab": "Anthropic",
+        "score": 151.88,
+        "low": 150.28,
+        "high": 153.6
+      },
+      {
+        "model": "Muse Spark",
+        "lab": "Meta AI",
+        "score": 151.88,
+        "low": 149.99,
+        "high": 153.93
       },
       {
         "model": "Grok 4.20",
         "lab": "xAI",
-        "score": 152.17,
-        "low": 150.5,
-        "high": 153.89
+        "score": 151.73,
+        "low": 150.16,
+        "high": 153.44
       },
       {
         "model": "Kimi K2.6",
         "lab": "Moonshot",
-        "score": 151.91,
-        "low": 150.2,
-        "high": 153.7
-      },
-      {
-        "model": "Claude Opus 4.5",
-        "lab": "Anthropic",
-        "score": 151.67,
-        "low": 150.14,
-        "high": 153.31
-      },
-      {
-        "model": "Inkling 2 Mini",
-        "lab": "Thinking Machines",
         "score": 151.51,
-        "low": 149.8,
-        "high": 153.35
-      },
-      {
-        "model": "Qwen 3.8 27B",
-        "lab": "Alibaba",
-        "score": 151.43,
-        "low": 149.66,
-        "high": 153.24
+        "low": 149.7,
+        "high": 153.34
       },
       {
         "model": "GPT-5 Pro",
         "lab": "OpenAI",
-        "score": 151.34,
-        "low": 149.4,
-        "high": 153.43
+        "score": 151.48,
+        "low": 149.46,
+        "high": 153.54
       },
       {
-        "model": "Qwen4-35B-A3B",
-        "lab": "Alibaba",
-        "score": 151.28,
-        "low": 149.29,
-        "high": 153.35
+        "model": "Claude Opus 4.5",
+        "lab": "Anthropic",
+        "score": 151.14,
+        "low": 149.66,
+        "high": 152.66
       },
       {
-        "model": "Kimi K2.7 Code",
-        "lab": "Moonshot",
-        "score": 151.2,
-        "low": 149.26,
-        "high": 153.24
-      },
-      {
-        "model": "Beam 1.0",
-        "lab": "Reflection",
-        "score": 151.0,
-        "low": 148.93,
-        "high": 153.21
+        "model": "Inkling 2 Mini",
+        "lab": "Thinking Machines",
+        "score": 151.02,
+        "low": 149.22,
+        "high": 152.88
       }
     ],
     "history": [],
-    "last_successful_ingest": "2026-12-20T18:40:42Z",
+    "last_successful_ingest": "2026-12-21T22:09:36Z",
     "source_data_url": "https://epoch.ai/data/eci_scores.csv",
     "source_data_license": "Epoch AI CC BY; verify linked external benchmark licenses for reuse"
   },
@@ -641,7 +641,7 @@
       "name": "Epoch Capabilities Index",
       "category": "Capabilities",
       "url": "https://epoch.ai/eci",
-      "last_source_date": "2026-12-20",
+      "last_source_date": "2026-12-21",
       "cadence": "Publisher updates; automated collection planned",
       "mode": "daily official CSV"
     },
@@ -680,8 +680,8 @@
   ],
   "ingestion": {
     "status": "success",
-    "last_attempt": "2026-12-20T18:40:42Z",
-    "last_success": "2026-12-20T18:40:42Z",
-    "notes": "Imported 271 valid ECI model rows and 0 release-dated observations from the linked CSV. Only the top 80 model comparisons are displayed."
+    "last_attempt": "2026-12-21T22:09:36Z",
+    "last_success": "2026-12-21T22:09:36Z",
+    "notes": "Imported 287 valid ECI model rows and 0 release-dated observations from the linked CSV. Only the top 80 model comparisons are displayed."
   }
 }
